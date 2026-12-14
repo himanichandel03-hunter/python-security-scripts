@@ -29,4 +29,4 @@ The port scanner is for learning only. Use it only on systems you own or have wr
 
 ## Author
 
-Your HIMANI CHANDEL | [LinkedIn](https://www.linkedin.com/in/himani-chandel-800491390?utm_source=share_via&utm_content=profile&utm_medium=member_android) | [GitHub](https://github.com/himanichandel03-hunter)
+ HIMANI CHANDEL | [LinkedIn](https://www.linkedin.com/in/himani-chandel-800491390?utm_source=share_via&utm_content=profile&utm_medium=member_android) | [GitHub](https://github.com/himanichandel03-hunter)
